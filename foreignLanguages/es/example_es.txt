@@ -1,0 +1,20 @@
+kaplumbağa: la tortuga [u+1f422]
+kelebek: la mariposa [u+1f98b]
+zürafa: la jirafa [u+1f992]
+ördek: el pato [u+1f986]
+çilek: la fresa [u+1f353]
+mantar: el hongo [u+1f344]
+balon: el globo [u+1f388]
+uçurtma: el papalote
+kurbağa: la rana [u+1f438]
+yürümek: caminar
+resim çizmek: dibujar un cuadro
+Kaplumbağa yavaş yürür.: La tortuga camina despacio.
+Kelebek çiçeğin üstünde.: La mariposa está sobre la flor.
+Çocuk balonu seviyor.: Al niño le gusta el globo.
+Ördek gölde yüzüyor.: El pato está nadando en el lago.
+Zürafanın boynu uzundur.: El cuello de la jirafa es largo.
+Çilek tatlıdır.: La fresa es dulce.
+Mantarı sepete koy.: Pon el hongo en la canasta.
+Uçurtma gökyüzünde uçuyor.: El papalote vuela en el cielo.
+Çiçeğe su veriyorum.: Le estoy echando agua a la flor.

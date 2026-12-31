@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- General -->
+    <string name="program_name">Languages</string>
+    <string name="hint_github">GPL V3 - https://github.com/muratsivas76/</string>
+</resources>

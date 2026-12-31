@@ -1,0 +1,33 @@
+# foreignLanguages settings file.
+# Lines starting with # are comments. Format: key = value (spaces and letter case do not matter).
+# If a key is missing or its value is invalid, the program uses its default value.
+
+# Language folder that was open when you last left the program.
+# The program writes this itself whenever you change the language in the combo box.
+Last language = 
+
+# Maximum amount of data read from one language folder when the database is generated.
+# Accepted forms: 512KB, 512 kb, 1MB, 2 mb, 10MB ... (a plain number means bytes).
+# When the limit is reached, reading stops and the database is built from what was read so far.
+# Change this value carefully: it is entirely your own responsibility.
+# A value beyond your phone's power may cause out-of-memory errors, so keep within its capacity.
+Maximum data size = 512KB
+
+# Number of answer choices shown in multiple choice questions (2-8).
+Choices per question = 4
+
+# Number of questions in one practice session.
+Questions per session = 20
+
+# How many questions of a session are taken from words you answered wrong before (0-100).
+# They are mixed in at random; 0 switches this off. Fewer are used if you have fewer such words.
+Review wrong answers = 5
+
+# Show emoji pictures for words that have an emoji tag (on/off).
+Show emoji = on
+
+# Speaker buttons and the Listening exercise use the voice of your phone (on/off).
+Speak = on
+
+# Speak the correct answer automatically after each answer (on/off).
+Autoplay = off

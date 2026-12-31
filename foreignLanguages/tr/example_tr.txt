@@ -1,0 +1,20 @@
+turtle: kaplumbağa [u+1f422]
+butterfly: kelebek [u+1f98b]
+giraffe: zürafa [u+1f992]
+duck: ördek [u+1f986]
+strawberry: çilek [u+1f353]
+mushroom: mantar [u+1f344]
+balloon: balon [u+1f388]
+kite: uçurtma
+frog: kurbağa [u+1f438]
+to walk: yürümek
+to draw a picture: resim çizmek
+The turtle walks slowly.: Kaplumbağa yavaş yürür.
+The butterfly is on the flower.: Kelebek çiçeğin üstünde.
+The child likes the balloon.: Çocuk balonu seviyor.
+The duck is swimming in the lake.: Ördek gölde yüzüyor.
+The giraffe's neck is long.: Zürafanın boynu uzundur.
+The strawberry is sweet.: Çilek tatlıdır.
+Put the mushroom in the basket.: Mantarı sepete koy.
+The kite is flying in the sky.: Uçurtma gökyüzünde uçuyor.
+I am watering the flower.: Çiçeğe su veriyorum.

@@ -1,0 +1,96 @@
+UYGULAMA LOGOSU (İKON) HAZIRLAMA REHBERİ
+=========================================
+
+Bu rehber, Languages uygulamasının logosunu hazırlarken uygulanan
+yöntemi özetler. Başka uygulamalar için de aynen kullanılabilir.
+
+
+1. TEMEL ÖLÇÜLER
+----------------
+- Boyut: 512x512 piksel, kare, PNG.
+- Renk modu: RGB (şeffaflık gerekmiyorsa alfa kanalı yok).
+- Dosya: res/drawable/logo.png (tek PNG, adaptive icon yok).
+- Hedef dosya boyutu: yaklaşık 100 KB civarı ya da altı.
+
+
+2. TAM TAŞAN KARE ZEMİN
+-----------------------
+- Arka plan 512x512'nin her pikselini doldurmalı.
+- Logonun içine köşe yuvarlatma, beyaz çerçeve, gölge ya da şeffaf
+  köşe KOYMAYIN. Köşeleri launcher kendisi yuvarlar.
+- Yuvarlatılmış kenar PNG'nin içine gömülürse, launcher'ın kendi
+  maskesiyle çakışır ve kenarlar kötü görünür.
+
+
+3. GÜVENLİ ALAN
+---------------
+- Önemli hiçbir öğe kenarlardan %10-12 (yaklaşık 50-60 piksel)
+  yakına gelmesin.
+- Launcher maskesi kenarları kırpsa bile hiçbir şey kesilmez.
+
+
+4. AZ ÖĞE, NET HİYERARŞİ
+------------------------
+- En fazla üç katman: üstte simge grubu, ortada başlık, altta ikincil
+  öğeler.
+- Küçük boyutta (48 piksel civarı) okunmayacak ince çizgi ve küçük
+  yazı kullanmayın.
+- Her öğe arasında eşit ve cömert boşluk bırakın.
+
+
+5. RENK
+-------
+- 4-5 rengi geçmeyin (örnek: mor, turkuaz, altın, beyaz ve bayraklar).
+- Büyük yüzeylerde düz renk yerine yumuşak gradyan kullanın
+  (örnek: koyu mordan açık mora; köşede hafif turkuaz parıltı).
+- Yazı ile zemin arasında güçlü kontrast olsun (koyu zemin, beyaz yazı).
+
+
+6. GERÇEK YAZI TİPLERİ
+----------------------
+- Latin harfler: Inter gibi modern bir font (başlıkta ExtraBold).
+- Arapça: sistem/sembol fontu değil, gerçek bir Arapça font
+  (Scheherazade New Bold gibi). Aksi hâlde harfler cansız görünür.
+- Kiril ve diğer yazılar için de o yazıya ait gerçek bir font kullanın.
+- Fontların lisansına dikkat edin (Inter ve Scheherazade New: SIL OFL,
+  serbest).
+
+
+7. BÜYÜK ÇİZ, KÜÇÜLT (SUPERSAMPLING)
+------------------------------------
+- Logoyu 4 kat büyük çizin (2048x2048), sonra 512x512'ye LANCZOS ile
+  indirin. Kenarlar pürüzsüz çıkar.
+- Mümkünse bayrak, rozet gibi şekilleri hazır resim yerine kodla
+  vektör gibi çizin; bu şekilde keskin kalırlar.
+- Ray tracer'la üretirken de aynı fikir: yüksek çözünürlükte render
+  edip küçültün.
+
+
+8. HARFLERİ ORTALAMA
+--------------------
+- Fontun kendi hizalamasına güvenmeyin. Harfin gerçek mürekkep
+  kutusunu (bounding box) ölçün ve rozetin tam ortasına koyun.
+- Arapça harflerde nokta harfin altında ya da üstünde olabilir:
+  noktayla birlikte ölçüp ortalayın, kenarlardan en az 15 piksel
+  boşluk bırakın.
+- Harf sığmıyorsa otomatik küçültün.
+
+
+9. KONTROL LİSTESİ
+------------------
+[ ] 512x512, kare, RGB PNG
+[ ] Zemin tam taşan, yuvarlatma ve beyaz çerçeve yok
+[ ] Önemli öğeler kenardan en az %10 içeride
+[ ] En fazla 4-5 renk, büyük yüzeyde gradyan
+[ ] Gerçek fontlar kullanıldı, harfler ortalandı
+[ ] 48x48'e küçültünce hâlâ okunuyor
+[ ] Açık ve koyu launcher zemininde denendi
+[ ] Dosya boyutu makul (yaklaşık 100 KB civarı ya da altı)
+
+
+10. NOT
+-------
+Tek PNG kullanıldığında, bazı launcher'lar ikonu küçültüp kendi zemini
+üzerine yerleştirebilir. Bunu tamamen çözen yöntem adaptive icon'dur
+(ön plan ve arka plan ayrı katman). Tek PNG düzeni bu durumda kabul
+edilmiş bir ödündür.
